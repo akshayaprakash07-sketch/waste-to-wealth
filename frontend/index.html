@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Waste to Wealth — scan a bottle, sell the idea</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="wordmark" href="#top">
+      <span class="wordmark-code">♻ 01</span>
+      Waste <span class="arrow">→</span> Wealth
+    </a>
+    <nav class="site-nav">
+      <a href="#scan">Scan</a>
+      <a href="#marketplace">Marketplace</a>
+      <a href="#how">How it works</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO / SCAN -->
+  <section class="hero" id="scan">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">Point a camera at your recycling bin</p>
+        <h1>A plastic bottle is a raw material,<br> not a piece of trash.</h1>
+        <p class="lede">Upload a photo. Our scanner reads the resin type, hands you build-ready recycling ideas with time and resale estimates, then lists your finished piece on the marketplace.</p>
+      </div>
+
+      <div class="scan-panel">
+        <div class="scanner" id="scanner">
+          <input type="file" id="fileInput" accept="image/*" hidden />
+          <div class="scanner-empty" id="scannerEmpty">
+            <div class="scanner-icon">⌸</div>
+            <p><strong>Drop a bottle photo here</strong></p>
+            <p class="muted">or click to browse — JPG / PNG, up to 8MB</p>
+            <button class="btn btn-primary" id="browseBtn" type="button">Choose photo</button>
+          </div>
+          <div class="scanner-preview" id="scannerPreview" hidden>
+            <img id="previewImg" alt="Uploaded bottle" />
+            <div class="scan-line" id="scanLine"></div>
+            <div class="stamp" id="stamp" hidden>
+              <div class="stamp-triangle" id="stampTriangle">1</div>
+              <div class="stamp-text">
+                <span class="stamp-material" id="stampMaterial">—</span>
+                <span class="stamp-confidence" id="stampConfidence">—</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <button class="btn btn-ghost" id="resetBtn" hidden type="button">Scan a different photo</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESULTS -->
+  <section class="results" id="results" hidden>
+    <div class="wrap">
+      <div class="results-head">
+        <p class="eyebrow" id="resultsSource">—</p>
+        <h2 id="resultsTitle">Recycling ideas for this bottle</h2>
+      </div>
+      <div class="idea-grid" id="ideaGrid"></div>
+    </div>
+  </section>
+
+  <section class="status-bar" id="statusBar" hidden>
+    <div class="wrap"><p id="statusText"></p></div>
+  </section>
+
+  <!-- MARKETPLACE -->
+  <section class="marketplace" id="marketplace">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">The exchange</p>
+        <h2>Sell what you build</h2>
+        <button class="btn btn-primary" id="openListingBtn" type="button">List a creation</button>
+      </div>
+
+      <div class="product-grid" id="productGrid">
+        <p class="muted" id="productEmpty">Loading listings…</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how" id="how">
+    <div class="wrap">
+      <p class="eyebrow">Process</p>
+      <h2>Three steps, one bin saved</h2>
+      <ol class="steps">
+        <li>
+          <span class="step-code">01</span>
+          <h3>Scan</h3>
+          <p>Photograph the bottle. The scanner reads resin type and colour to estimate what it's made of.</p>
+        </li>
+        <li>
+          <span class="step-code">02</span>
+          <h3>Build</h3>
+          <p>Pick an idea matched to that material — with tools, time, and a resale estimate attached.</p>
+        </li>
+        <li>
+          <span class="step-code">03</span>
+          <h3>Sell</h3>
+          <p>List the finished piece on the marketplace and put real money behind the material you saved.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+</main>
+
+<!-- LISTING MODAL -->
+<div class="modal-backdrop" id="modalBackdrop" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-head">
+      <h3 id="modalTitle">List a creation</h3>
+      <button class="modal-close" id="modalClose" type="button" aria-label="Close">✕</button>
+    </div>
+    <form id="listingForm">
+      <label>
+        Title
+        <input type="text" name="title" required placeholder="e.g. Hanging Terrarium Duo" />
+      </label>
+      <label>
+        Material
+        <select name="material" id="materialSelect"></select>
+      </label>
+      <div class="form-row">
+        <label>
+          Price (₹)
+          <input type="number" name="price" min="1" required placeholder="250" />
+        </label>
+        <label>
+          Your name
+          <input type="text" name="seller" required placeholder="e.g. Asha P." />
+        </label>
+      </div>
+      <label>
+        Description
+        <textarea name="description" rows="3" placeholder="Materials used, dimensions, care notes…"></textarea>
+      </label>
+      <p class="muted small" id="reuseImageNote"></p>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-ghost" id="cancelListingBtn">Cancel</button>
+        <button type="submit" class="btn btn-primary">Publish listing</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Waste to Wealth — turning resin codes into revenue.</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

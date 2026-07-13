@@ -1,0 +1,18 @@
+{
+  "name": "waste-to-wealth-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Waste to Wealth — plastic bottle recognition, recycling suggestions and marketplace",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "multer": "^2.0.0",
+    "nanoid": "^3.3.7",
+    "sharp": "^0.33.4"
+  }
+}

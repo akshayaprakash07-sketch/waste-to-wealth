@@ -1,0 +1,180 @@
+{
+  "clear_pet": {
+    "label": "Clear PET (Resin Code 1)",
+    "commonSource": "Water & clear beverage bottles",
+    "resinCode": 1,
+    "ideas": [
+      {
+        "title": "Self-watering planter",
+        "difficulty": "Easy",
+        "timeMinutes": 20,
+        "materialsNeeded": ["Cutter knife", "Cotton wick", "Soil"],
+        "estResaleValue": [80, 180],
+        "co2SavedGrams": 82
+      },
+      {
+        "title": "Desk organiser trio",
+        "difficulty": "Easy",
+        "timeMinutes": 30,
+        "materialsNeeded": ["Cutter knife", "Acrylic paint", "Sandpaper"],
+        "estResaleValue": [120, 250],
+        "co2SavedGrams": 82
+      },
+      {
+        "title": "Drip irrigation kit for balcony plants",
+        "difficulty": "Medium",
+        "timeMinutes": 40,
+        "materialsNeeded": ["Hot needle/awl", "Tubing", "Cap"],
+        "estResaleValue": [150, 300],
+        "co2SavedGrams": 82
+      },
+      {
+        "title": "Hanging terrarium",
+        "difficulty": "Medium",
+        "timeMinutes": 45,
+        "materialsNeeded": ["Cutter knife", "Jute rope", "Small plants"],
+        "estResaleValue": [200, 450],
+        "co2SavedGrams": 82
+      }
+    ]
+  },
+  "green_pet": {
+    "label": "Green-tinted PET (Resin Code 1)",
+    "commonSource": "Soft drink & soda bottles",
+    "resinCode": 1,
+    "ideas": [
+      {
+        "title": "Bird feeder",
+        "difficulty": "Easy",
+        "timeMinutes": 25,
+        "materialsNeeded": ["Wooden spoons", "Cutter knife", "String"],
+        "estResaleValue": [100, 220],
+        "co2SavedGrams": 82
+      },
+      {
+        "title": "Table lamp shade",
+        "difficulty": "Medium",
+        "timeMinutes": 50,
+        "materialsNeeded": ["LED bulb kit", "Cutter knife", "Spray paint"],
+        "estResaleValue": [300, 600],
+        "co2SavedGrams": 82
+      },
+      {
+        "title": "Mosaic wind chime",
+        "difficulty": "Medium",
+        "timeMinutes": 35,
+        "materialsNeeded": ["Beads", "Fishing line", "Hook"],
+        "estResaleValue": [150, 320],
+        "co2SavedGrams": 82
+      }
+    ]
+  },
+  "opaque_hdpe": {
+    "label": "Opaque HDPE (Resin Code 2)",
+    "commonSource": "Milk, detergent & shampoo bottles",
+    "resinCode": 2,
+    "ideas": [
+      {
+        "title": "Scoop / funnel set",
+        "difficulty": "Easy",
+        "timeMinutes": 15,
+        "materialsNeeded": ["Cutter knife", "Sandpaper"],
+        "estResaleValue": [60, 140],
+        "co2SavedGrams": 74
+      },
+      {
+        "title": "Stackable storage bin",
+        "difficulty": "Medium",
+        "timeMinutes": 40,
+        "materialsNeeded": ["Cutter knife", "Acrylic paint", "Hinge tape"],
+        "estResaleValue": [180, 380],
+        "co2SavedGrams": 74
+      },
+      {
+        "title": "Garden watering can",
+        "difficulty": "Easy",
+        "timeMinutes": 20,
+        "materialsNeeded": ["Hot needle/awl", "Cap"],
+        "estResaleValue": [90, 200],
+        "co2SavedGrams": 74
+      }
+    ]
+  },
+  "amber_pet": {
+    "label": "Amber / brown PET",
+    "commonSource": "Juice, sauce & pharma bottles",
+    "resinCode": 1,
+    "ideas": [
+      {
+        "title": "Amber apothecary vase",
+        "difficulty": "Easy",
+        "timeMinutes": 20,
+        "materialsNeeded": ["Cutter knife", "Sandpaper", "Twine"],
+        "estResaleValue": [120, 260],
+        "co2SavedGrams": 82
+      },
+      {
+        "title": "Pen & pencil holder",
+        "difficulty": "Easy",
+        "timeMinutes": 15,
+        "materialsNeeded": ["Cutter knife", "Fabric scraps", "Glue"],
+        "estResaleValue": [80, 160],
+        "co2SavedGrams": 82
+      }
+    ]
+  },
+  "blue_pet": {
+    "label": "Blue-tinted PET / PP",
+    "commonSource": "Mineral water & sports drink bottles",
+    "resinCode": 1,
+    "ideas": [
+      {
+        "title": "Ocean-themed pen stand",
+        "difficulty": "Easy",
+        "timeMinutes": 20,
+        "materialsNeeded": ["Cutter knife", "Blue beads", "Glue gun"],
+        "estResaleValue": [90, 190],
+        "co2SavedGrams": 82
+      },
+      {
+        "title": "Aquarium decoration cave",
+        "difficulty": "Medium",
+        "timeMinutes": 35,
+        "materialsNeeded": ["Cutter knife", "Aquarium-safe sealant"],
+        "estResaleValue": [150, 320],
+        "co2SavedGrams": 82
+      }
+    ]
+  },
+  "mixed_colored": {
+    "label": "Mixed-colour plastic",
+    "commonSource": "General coloured beverage / cosmetic bottles",
+    "resinCode": 7,
+    "ideas": [
+      {
+        "title": "Wall-mounted mini planters",
+        "difficulty": "Easy",
+        "timeMinutes": 25,
+        "materialsNeeded": ["Cutter knife", "Wall hooks", "Soil"],
+        "estResaleValue": [100, 220],
+        "co2SavedGrams": 78
+      },
+      {
+        "title": "Piggy bank / coin jar",
+        "difficulty": "Easy",
+        "timeMinutes": 20,
+        "materialsNeeded": ["Cutter knife", "Acrylic paint"],
+        "estResaleValue": [80, 180],
+        "co2SavedGrams": 78
+      },
+      {
+        "title": "Ecobrick building block",
+        "difficulty": "Medium",
+        "timeMinutes": 60,
+        "materialsNeeded": ["Non-recyclable plastic scraps", "Stick to compress"],
+        "estResaleValue": [40, 100],
+        "co2SavedGrams": 78
+      }
+    ]
+  }
+}
